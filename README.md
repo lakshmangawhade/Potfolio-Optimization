@@ -64,8 +64,7 @@ Portfolio optimization is a process of allocating funds into financial assets wi
 
 Having predicted the stock prices, we then calculate the relevant expected returns. From these we apply an optimisation technique, using a custom sharpe ratio loss function that optimises the returns over the portfolio risk, while sparcifying the output weights, expressing the tradeoff between portfolio optimality and simplicity=.
 
-The relevant project schematic follows
-![alt text](https://github.com/AnnaSkarpalezou/Portfolio-Optimization-using-Machine-Learning/blob/main/Pictures/Model%20Architecture-2.jpeg)
+
 
 ### Built With
 
@@ -107,50 +106,9 @@ The data set used in this project can be accessed and imported directly into eac
 Each of the models in the models folder, can be used to predict futute stock prices. The dataset expected is a 2d dataframe, with dates as rows and different metrics for stocks in columns. The Portfolio Optimizer file, when fed predicted prices will output the weights for a portfolio of maximised returns over risk (sharpe ratio), sparcified through the l1 Lasso loss function.
 
 
-<!-- CONTRIBUTING -->
-## Contributing
-
-Contributions are what make the open source community such an amazing place to be learn, inspire, and create. Any contributions you make are **greatly appreciated**.
-
-1. Fork the Project
-2. Create your Feature Branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your Changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the Branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
-
-
-<!-- LICENSE -->
-## License
-
-Distributed under the MIT License. See `LICENSE` for more information.
-
-<!-- CONTACT -->
-
-Project Link: [https://github.com/AnnaSkarpalezou/Portfolio-Optimization-using-Machine-Learning](https://github.com/AnnaSkarpalezou/Portfolio-Optimization-using-Machine-Learning)
-
-## Team Members
-
-|Name     |  Handle   | 
-|---------|-----------------|
-|[Anna Skarpalezou](https://github.com/AnnaSkarpalezou)| @annaskarpalezou       |
-|[Jorge Barreno](https://github.com/jab1255)| @jab1255        |
-|[Arjun Tisseverasinghe](https://github.com/arjuntisse) |     @arjuntisse    |
-
-<!-- ACKNOWLEDGEMENTS -->
-## Acknowledgements
 
 
 
 
-
-<!-- MARKDOWN LINKS & IMAGES -->
-<!-- https://www.markdownguide.org/basic-syntax/#reference-style-links -->
-
-[license-shield]: https://img.shields.io/github/license/othneildrew/Best-README-Template.svg?style=for-the-badge
-[license-url]: https://opensource.org/licenses/MIT
-[linkedin-shield]: https://img.shields.io/badge/-LinkedIn-black.svg?style=for-the-badge&logo=linkedin&colorB=555
-[linkedin-url]: https://linkedin.com/in/othneildrew
-[product-screenshot]: images/screenshot.png
 
 
